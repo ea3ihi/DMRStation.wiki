@@ -1,0 +1,8 @@
+**File not found problem**
+
+For some reason the DMRStation binary looks for _/lib/ld-linux.so.3_ and if it is not found it will throw a file not found error that does not give a clue of what the real problem is.
+This is solved creating a link from _/lib/ld-linux-armhf.so.3_
+
+`ln -s /lib/ld-linux-armhf.so.3 /lib/ld-linux.so.3`
+
+also using `ldd -r` can help to troubleshoot other library dependency issues.
