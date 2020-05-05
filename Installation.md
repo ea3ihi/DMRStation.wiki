@@ -1,3 +1,15 @@
+Installing from source
+
+You will need to install some dependencies as for instance libgtk-3-dev and libpulse-dev.
+
+`git clone https://github.com/ea3ihi/DMRStation.git`
+`cd DMRStation`
+`make`
+
+
+
+# Installation issues
+
 **File not found problem**
 
 For some reason the DMRStation binary looks for _/lib/ld-linux.so.3_ and if it is not found it will throw a file not found error that does not give a clue of what the real problem is.
