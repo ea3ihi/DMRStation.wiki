@@ -1,4 +1,4 @@
-Installing from source
+## Installing from source
 
 You will need to install some dependencies as for instance libgtk-3-dev and libpulse-dev.
 
