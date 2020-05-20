@@ -16,9 +16,7 @@ Try stopping and restarting the pulse server:
 
 `pulseaudio --start`
 
-
-
-
+Take into account that you can have audio output via the HDMI link to your monitor by default.
 
 
 
