@@ -3,8 +3,11 @@
 You will need to install some dependencies as for instance libgtk-3-dev and libpulse-dev.
 
 `git clone https://github.com/ea3ihi/DMRStation.git`
+
 `cd DMRStation`
+
 `make`
+
 
 
 
@@ -18,3 +21,7 @@ This is solved creating a link from _/lib/ld-linux-armhf.so.3_
 `ln -s /lib/ld-linux-armhf.so.3 /lib/ld-linux.so.3`
 
 also using `ldd -r` can help to troubleshoot other library dependency issues.
+
+# md380-emu
+
+You can get the emulator from: https://github.com/DVSwitch/md380tools/tree/master/emulator
