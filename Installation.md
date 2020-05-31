@@ -8,6 +8,12 @@ You will need to install some dependencies as for instance libgtk-3-dev and libp
 
 `make`
 
+## Binary only installation
+
+There is a specific repository for binary only installation. You can find further information in it.
+
+https://github.com/ea3ihi/DMRStation-release
+
 
 
 
